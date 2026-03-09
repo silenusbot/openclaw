@@ -28,6 +28,7 @@ jobs:
       - name: Build and push
         uses: docker/bake-action@v5
         with:
+          files: docker-bake.hcl
           push: true
           # Layer cache stored in GitHub Actions cache — speeds up rebuilds
           # significantly when only the extension layer changes (the large
