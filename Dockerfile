@@ -38,6 +38,7 @@ RUN curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg \
     && apt-get update && apt-get install -y --no-install-recommends \
         ffmpeg \
         gh \
+        jq \
         python3 \
         python3-pip \
         python3-venv \
