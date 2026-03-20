@@ -5,7 +5,7 @@
 variable "OPENCLAW_VERSION" {
   # Must match the pinned version in the Dockerfile ARG OPENCLAW_BASE.
   # Update both when upgrading the base image.
-  default = "2026.3.7"
+  default = "2026.3.13-1"
 }
 
 variable "REGISTRY" {

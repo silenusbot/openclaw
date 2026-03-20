@@ -10,7 +10,7 @@
 # To target a pinned release instead of latest:
 #   docker build --build-arg OPENCLAW_BASE=ghcr.io/openclaw/openclaw:2026.2.26 -t openclaw:truenas .
 # https://github.com/openclaw/openclaw/pkgs/container/openclaw
-ARG OPENCLAW_BASE=ghcr.io/openclaw/openclaw:2026.3.7
+ARG OPENCLAW_BASE=ghcr.io/openclaw/openclaw:2026.3.13-1
 FROM ${OPENCLAW_BASE}
 
 # UID/GID for the container's `node` user.
